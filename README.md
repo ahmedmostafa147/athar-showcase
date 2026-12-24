@@ -1,3 +1,5 @@
+![Athar](docs/banner.jpg)
+
 # Athar (أثر) — a daily Islamic companion app
 
 Athar is a Flutter app for daily worship: the Mushaf, prayer times and adhan, azkar, hadith, a library, and a daily tracker. No accounts, no servers, no ads. It is published on Google Play.
